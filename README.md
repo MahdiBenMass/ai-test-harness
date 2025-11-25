@@ -16,7 +16,7 @@ Quick setup (Windows PowerShell)
     .\.venv\Scripts\Activate.ps1
     pip install -r requirements-dev.txt
 
-Run tests
+Run tests 
 
     pytest -q
 
